@@ -1,0 +1,31 @@
+message_id,text,intent_label,classification_confidence,channel,language,word_count,is_resolved
+MSG-1532,The quality of TabletX 12 has gone downhill. Very disappointed.,complaint,0.823,live_chat,en,10,True
+MSG-1673,I was charged $500.00 twice for the same VR Headset Plus. Fix this immediately.,complaint,0.75,live_chat,ar,14,True
+MSG-1525,Your GamePass Pro has been down for 29 hours and I can't access my account.,complaint,0.879,live_chat,de,15,True
+MSG-1698,I was charged $151.00 twice for the same PowerBank Titan. Fix this immediately.,complaint,0.853,live_chat,en,13,True
+MSG-1572,Can't connect my CloudCam 360 to WiFi after the latest firmware update.,technical_issue,0.734,in_app,en,12,True
+MSG-1460,The AirBuds Max microphone doesn't work during DataVault calls.,technical_issue,0.95,email,pt,9,True
+MSG-1085,Bluetooth pairing fails between SmartLock V2 and my other devices.,technical_issue,0.925,in_app,en,10,True
+MSG-1293,CloudSync integration with Smart Thermostat stopped working yesterday.,technical_issue,0.979,in_app,pt,8,True
+MSG-1001,I need to change the shipping address for my Smart Thermostat order.,request,0.934,live_chat,en,12,True
+MSG-1362,I need to change the shipping address for my DroneFlyer Mini order.,request,0.752,live_chat,en,12,True
+MSG-1332,Please send me a replacement HomeHub Speaker in Sunset Orange.,request,0.948,phone,fr,10,True
+MSG-1033,I need to change the shipping address for my Portable Monitor order.,request,0.873,email,en,12,True
+MSG-1238,What payment methods do you accept for CloudCam 360?,inquiry,0.935,email,fr,9,True
+MSG-1014,Is E-Reader Glow eligible for the current promotion?,inquiry,0.976,email,en,8,True
+MSG-1527,Can you tell me if the FitBand Ultra is compatible with GamePass Pro?,inquiry,0.861,social_media,en,13,True
+MSG-1049,Is the CloudCam 360 available in Lavender Purple?,inquiry,0.756,in_app,de,8,True
+MSG-1681,The E-Reader Glow exceeded my expectations. Great value for $955.00.,feedback_positive,0.972,email,ar,10,True
+MSG-1583,Your PhotoCloud team was incredibly helpful with my TabletX 12 setup.,feedback_positive,0.755,in_app,fr,11,True
+MSG-1655,Fastest delivery ever! Got my HomeHub Speaker in just 1 days.,feedback_positive,0.935,phone,pt,11,True
+MSG-1305,Fastest delivery ever! Got my TabletX 12 in just 51 days.,feedback_positive,0.848,email,en,11,True
+MSG-1387,Transfer my TechCare Plus subscription to a different email address.,request,0.818,live_chat,en,10,True
+MSG-1137,Please refund the $657.00 charged for VR Headset Plus order #87994.,request,0.743,social_media,en,11,True
+MSG-1415,Can you escalate my CloudCam 360 complaint to a manager?,request,0.979,live_chat,en,10,True
+MSG-1411,I need an invoice for my E-Reader Glow purchase of $447.00.,request,0.738,social_media,de,11,True
+MSG-1582,I'd like to cancel my DataVault subscription effective immediately.,request,0.963,phone,es,9,True
+MSG-1627,I want to upgrade my SmartLock V2 to the premium version.,request,0.888,social_media,en,11,True
+MSG-1278,I've contacted support 49 times about my TabletX 12 issue with no resolution.,complaint,0.906,in_app,ar,13,True
+MSG-1274,The VR Headset Plus microphone doesn't work during DataVault calls.,technical_issue,0.968,live_chat,pt,10,True
+MSG-1621,The Forest Green screen on my PowerBank Titan keeps flickering randomly.,technical_issue,0.856,in_app,en,11,True
+MSG-1665,Is Smart Thermostat eligible for the current promotion?,inquiry,0.749,live_chat,de,8,True
